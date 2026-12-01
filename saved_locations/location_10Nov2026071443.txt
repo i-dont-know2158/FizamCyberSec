@@ -1,0 +1,5 @@
+Latitude: 5.548498
+Longitude: 115.848663
+Accuracy: 61 meters
+Google Maps: https://www.google.com/maps/place/5.548498,115.848663
+Date: 10Nov2026071443

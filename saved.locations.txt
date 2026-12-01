@@ -1,0 +1,104 @@
+
+=== New Location Captured ===
+Latitude: 5.548503
+Longitude: 115.848679
+Accuracy: 64 meters
+Google Maps: https://www.google.com/maps/place/5.548503,115.848679
+Date: 07Nov2026070423
+
+
+=== New Location Captured ===
+Latitude: 5.542863
+Longitude: 115.849272
+Accuracy: 18 meters
+Google Maps: https://www.google.com/maps/place/5.542863,115.849272
+Date: 07Nov2026073438
+
+
+=== New Location Captured ===
+Latitude: 5.548503
+Longitude: 115.848679
+Accuracy: 64 meters
+Google Maps: https://www.google.com/maps/place/5.548503,115.848679
+Date: 07Nov2026074010
+
+
+=== New Location Captured ===
+Latitude: 5.542859
+Longitude: 115.84927
+Accuracy: 18 meters
+Google Maps: https://www.google.com/maps/place/5.542859,115.84927
+Date: 07Nov2026074533
+
+
+=== New Location Captured ===
+Latitude: 1.5408666
+Longitude: 103.5770225
+Accuracy: 13.946999549865723 meters
+Google Maps: https://www.google.com/maps/place/1.5408666,103.5770225
+Date: 07Nov2026093217
+
+
+=== New Location Captured ===
+Latitude: 5.539815000000001
+Longitude: 115.854919
+Accuracy: 241 meters
+Google Maps: https://www.google.com/maps/place/5.539815000000001,115.854919
+Date: 08Nov2026080903
+
+
+=== New Location Captured ===
+Latitude: 40.414414414414416
+Longitude: -3.6917549977116657
+Accuracy: 2000 meters
+Google Maps: https://www.google.com/maps/place/40.414414414414416,-3.6917549977116657
+Date: 08Nov2026081657
+
+
+=== New Location Captured ===
+Latitude: 5.548498
+Longitude: 115.848663
+Accuracy: 61 meters
+Google Maps: https://www.google.com/maps/place/5.548498,115.848663
+Date: 10Nov2026071443
+
+
+=== New Location Captured ===
+Latitude: 5.5485402
+Longitude: 115.8484018
+Accuracy: 20.52400016784668 meters
+Google Maps: https://www.google.com/maps/place/5.5485402,115.8484018
+Date: 10Nov2026071503
+
+
+=== New Location Captured ===
+Latitude: 4.4899987
+Longitude: 118.6042092
+Accuracy: 77.5999984741211 meters
+Google Maps: https://www.google.com/maps/place/4.4899987,118.6042092
+Date: 17Nov2026062548
+
+
+=== New Location Captured ===
+Latitude: 5.548484
+Longitude: 115.848572
+Accuracy: 99 meters
+Google Maps: https://www.google.com/maps/place/5.548484,115.848572
+Date: 20Nov2026074957
+
+
+=== New Location Captured ===
+Latitude: 3.0630436159543497
+Longitude: 101.66156548417263
+Accuracy: 179 meters
+Google Maps: https://www.google.com/maps/place/3.0630436159543497,101.66156548417263
+Date: 01Dec2026090937
+
+
+=== New Location Captured ===
+Latitude: 5.8058
+Longitude: 116.1962
+Accuracy: 50000 meters
+Google Maps: https://www.google.com/maps/place/5.8058,116.1962
+Date: 01Dec2026094343
+
